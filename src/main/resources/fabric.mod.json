@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "liquidum",
+  "version": "${version}",
+  "name": "Liquidum",
+  "description": "Instant local terrain snapshots and configurable chunk cache for Sodium.",
+  "authors": ["smerk3r"],
+  "contact": {
+    "sources": "https://github.com/smerk3r/Liquidum"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.liquidmods.liquidum.LiquidumClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "sodium": ">=0.8.15"
+  }
+}
